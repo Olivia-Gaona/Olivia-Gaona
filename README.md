@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👩‍💻 Olivia Gaona
 
-<!--
-**Olivia-Gaona/Olivia-Gaona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Engenharia da Computação](https://img.shields.io/badge/Computer_Engineering_Senior-grey?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity_Focus-blue?style=for-the-badge)
 
-Here are some ideas to get you started:
+## 📌 About Me
+I am a senior **Computer Engineering** student based in Brazil, currently in my final year. I am a bilingual professional, fluent in **English** (American and British) and **Spanish**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is transitioning toward **Software Development** and **Cybersecurity**. I am deeply involved in research regarding **AI data privacy** and sensitive information handling in LLM prompts for my thesis, which has a submission deadline of **June 8, 2026**.
+
+Currently, I work with the **Power Platform** suite, building automated solutions and data-driven applications. I am also developing a **Lunar Rover simulation** using Unity and C# for an exhibition on June 15, 2026.
+
+---
+
+## 🤖 Skills & Technologies
+
+### Languages & Frameworks
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,python,js,java,cpp,unity,dotnet" alt="Languages" />
+</p>
+
+### Tools & Infrastructure
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=sql,mysql,powershell,github,git,bi" alt="Tools" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Olivia-Gaona&show_icons=true&theme=radical&hide_border=true" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olivia-Gaona&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
+</p>
