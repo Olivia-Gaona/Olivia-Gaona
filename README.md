@@ -3,7 +3,7 @@
 ![Engenharia da Computação](https://img.shields.io/badge/Computer_Engineering_Senior-grey?style=for-the-badge)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity_Focus-blue?style=for-the-badge)
 
-## 📌 About Me
+## About Me
 I am a senior **Computer Engineering** student based in Brazil, currently in my final year. I am a bilingual professional, fluent in **English** (American and British) and **Spanish**.
 
 My current focus is transitioning toward **Software Development** and **Cybersecurity**. I am deeply involved in research regarding **AI data privacy** and sensitive information handling in LLM prompts for my thesis, which has a submission deadline of **June 8, 2026**.
