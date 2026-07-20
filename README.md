@@ -4,7 +4,7 @@
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity_Focus-6667AB?style=for-the-badge&logoColor=white)
 
 ## About Me
-I am a senior **Computer Engineering** student based in Brazil. I am a bilingual professional, fluent in **English** (American and British) and **Spanish**.
+I am a **Computer Engineering** student based in Brazil. I am a bilingual professional, fluent in **English** (American and British) and **Spanish**.
 
 My current focus is transitioning toward **Software Development** and **Cybersecurity**. I am deeply involved in research regarding **AI data privacy** and sensitive information handling in LLM prompts for my thesis, which has a submission deadline of **June 8, 2026**.
 
@@ -16,7 +16,7 @@ Currently, I work with the **Power Platform** suite, building automated solution
 
 ### Languages & Frameworks
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,python,js,java,cpp,unity,dotnet&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,python,java,c++,unity,dotnet&theme=dark" alt="Languages" />
 </p>
 
 ### Tools & Infrastructure
